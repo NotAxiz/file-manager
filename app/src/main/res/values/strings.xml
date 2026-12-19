@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Filer</string>
+    <string name="app_name">File Manager</string>
 
     <!-- Navigation -->
     <string name="tab_browse">Browse</string>
@@ -96,7 +96,7 @@
     <string name="search_example_2">car insurance renewal</string>
     <string name="search_example_3">notes about system architecture</string>
     <string name="search_example_4">photos of my car</string>
-    <string name="search_tip_smart">Describe what you\'re looking for. Filer matches by meaning, on your phone.</string>
+    <string name="search_tip_smart">Describe what you\'re looking for. File Manager matches by meaning, on your phone.</string>
     <string name="search_tip_basic">Searching file names and text. Turn on smart search in Settings to search by meaning.</string>
     <string name="search_empty_title">No matching files</string>
     <string name="search_empty_body">Try different words, or describe what\'s in the file.</string>
@@ -164,11 +164,11 @@
     <string name="rescan_now">Rescan folders now</string>
     <string name="clear_index">Clear search index</string>
     <string name="clear_index_title">Clear search index?</string>
-    <string name="clear_index_body">Search data is rebuilt the next time Filer goes through your folders. Your files aren\'t touched.</string>
+    <string name="clear_index_body">Search data is rebuilt the next time File Manager goes through your folders. Your files aren\'t touched.</string>
     <string name="remove_model">Remove smart search model</string>
     <string name="remove_model_title">Remove smart search?</string>
     <string name="remove_model_body">Frees 485 MB. Search falls back to names and text until you turn it on again.</string>
-    <string name="version_label">Filer %1$s</string>
+    <string name="version_label">File Manager %1$s</string>
 
     <!-- Indexing details -->
     <string name="cd_more">More options</string>
@@ -199,7 +199,7 @@
     <string name="rebuild_index">Rebuild index</string>
     <string name="rebuild_index_title">Rebuild the search index?</string>
     <string name="rebuild_index_body">Every file is read and prepared again. This can take a while and uses battery. Your files aren\'t changed.</string>
-    <string name="storage_title">Storage used by Filer</string>
+    <string name="storage_title">Storage used by File Manager</string>
     <string name="storage_total">%1$s in total</string>
     <string name="storage_search_data">Search index</string>
     <string name="storage_model">Smart search model</string>
@@ -212,7 +212,7 @@
     <string name="storage_clear_temporary_title">Clear %1$s of temporary files?</string>
     <string name="storage_clear_temporary_body">These are ready-to-run copies of the AI models. They’re made again the next time a model starts, so smart search or the next AI task will take longer to start once.</string>
     <string name="storage_clear">Clear</string>
-    <string name="storage_total_note">Everything Filer keeps on this phone, as in Android’s Settings › Apps</string>
+    <string name="storage_total_note">Everything File Manager keeps on this phone, as in Android’s Settings › Apps</string>
     <string name="storage_free">%1$s free on this phone</string>
     <string name="file_types_title">File types</string>
     <string name="resources_title">Live phone resource usage</string>
@@ -259,26 +259,26 @@
     <string name="accelerator_auto_body">Uses the GPU when available for faster indexing</string>
     <string name="accelerator_cpu">CPU only</string>
     <string name="accelerator_cpu_body">Slower, but works on every phone</string>
-    <string name="accelerator_note">Changes take effect the next time Filer starts.</string>
+    <string name="accelerator_note">Changes take effect the next time File Manager starts.</string>
     <string name="about_model_title">About this model</string>
     <string name="about_model_local">Runs on this phone</string>
     <string name="about_model_local_body">Your files and searches are never sent anywhere.</string>
     <string name="about_model_network">Downloaded once</string>
-    <string name="about_model_network_body">From Hugging Face, the only time Filer uses the internet.</string>
+    <string name="about_model_network_body">From Hugging Face, the only time File Manager uses the internet.</string>
     <string name="about_model_storage">Storage</string>
-    <string name="about_model_storage_body">%1$s in Filer\'s private storage</string>
+    <string name="about_model_storage_body">%1$s in File Manager\'s private storage</string>
 
     <!-- Privacy -->
     <string name="privacy_hero_title">Everything stays on your phone</string>
-    <string name="privacy_hero_body">Filer reads your files, prepares them for search and answers your searches entirely on this device. There are no accounts, no analytics and no servers.</string>
-    <string name="privacy_access_title">What Filer can see</string>
+    <string name="privacy_hero_body">File Manager reads your files, prepares them for search and answers your searches entirely on this device. There are no accounts, no analytics and no servers.</string>
+    <string name="privacy_access_title">What File Manager can see</string>
     <string name="privacy_access_folders">All files access</string>
     <string name="privacy_access_folders_body">Used to browse your storage like a file manager. Only folders you add to smart search are read for their content.</string>
     <string name="privacy_access_photos">Smart search folders</string>
     <string name="privacy_access_photos_body">Their text and photos are turned into search data that stays on this phone.</string>
     <string name="privacy_access_notifications">Notifications</string>
     <string name="privacy_access_notifications_body">Only to show progress while files are being prepared.</string>
-    <string name="privacy_stores_title">What Filer keeps</string>
+    <string name="privacy_stores_title">What File Manager keeps</string>
     <string name="privacy_stores_pointers">Links to your files</string>
     <string name="privacy_stores_pointers_body">Names, sizes and dates. Files are never copied.</string>
     <string name="privacy_stores_snippets">Text from your documents</string>
@@ -319,13 +319,13 @@
 
     <!-- All files access & setup -->
     <string name="access_title">Allow access to your files</string>
-    <string name="access_body">Filer works like a file manager, so it needs Android\'s “All files access”. Tap below, then switch it on for Filer.</string>
+    <string name="access_body">File Manager works like a file manager, so it needs Android\'s “All files access”. Tap below, then switch it on for File Manager.</string>
     <string name="access_point_browse">Browse every folder, like the Files app</string>
     <string name="access_point_private">Nothing leaves your phone. There\'s no account and no server.</string>
     <string name="access_point_choose">You choose which folders are searched by meaning</string>
     <string name="access_allow">Allow access</string>
     <string name="smart_setup_title">Search by meaning</string>
-    <string name="smart_setup_body">Pick folders to search by what\'s inside the files. Filer prepares them slowly in the background, so this can take a few days for big folders.</string>
+    <string name="smart_setup_body">Pick folders to search by what\'s inside the files. File Manager prepares them slowly in the background, so this can take a few days for big folders.</string>
     <string name="smart_setup_hint">Every file stays searchable by name. You can add or remove folders any time.</string>
     <string name="action_skip_for_now">Skip for now</string>
 
@@ -491,7 +491,7 @@
     <string name="locked_body">Protected with your screen lock</string>
     <string name="locked_empty_title">Nothing locked yet</string>
     <string name="locked_empty_body">Move private files here from a file\'s menu. They\'re hidden from other apps and from search.</string>
-    <string name="locked_warning">Locked files are stored only inside Filer. Uninstalling Filer or clearing its storage deletes them.</string>
+    <string name="locked_warning">Locked files are stored only inside File Manager. Uninstalling File Manager or clearing its storage deletes them.</string>
     <string name="locked_auth_title">Open Locked folder</string>
     <string name="locked_auth_subtitle">Confirm it\'s you</string>
     <string name="locked_closed_title">Locked folder is locked</string>
@@ -507,7 +507,7 @@
         <item quantity="one">Move %d item to Locked folder?</item>
         <item quantity="other">Move %d items to Locked folder?</item>
     </plurals>
-    <string name="lock_confirm_body">They\'ll be hidden from other apps, from Recent and from search, and need your screen lock to open.\n\nLocked files are stored only inside Filer: uninstalling Filer or clearing its storage deletes them.</string>
+    <string name="lock_confirm_body">They\'ll be hidden from other apps, from Recent and from search, and need your screen lock to open.\n\nLocked files are stored only inside File Manager: uninstalling File Manager or clearing its storage deletes them.</string>
     <plurals name="delete_locked_title">
         <item quantity="one">Delete %d locked item forever?</item>
         <item quantity="other">Delete %d locked items forever?</item>
@@ -526,8 +526,8 @@
     <string name="search_notice_around">Nothing from exactly then. Showing files from around that time.</string>
     <string name="search_notice_no_words">No file names or text mention “%s”. Showing everything else that matches.</string>
     <string name="place_permission_title">Search photos by place</string>
-    <string name="place_permission_body">Allow Filer to read where your photos were taken. Places are matched on your phone with a built-in list of towns and countries; nothing is sent anywhere.</string>
-    <string name="place_permission_denied">Allow “Access to media location” in Filer\'s app permissions.</string>
+    <string name="place_permission_body">Allow File Manager to read where your photos were taken. Places are matched on your phone with a built-in list of towns and countries; nothing is sent anywhere.</string>
+    <string name="place_permission_denied">Allow “Access to media location” in File Manager\'s app permissions.</string>
     <string name="action_allow">Allow</string>
     <string name="action_expand">Expand</string>
     <string name="action_collapse">Collapse</string>
@@ -539,8 +539,8 @@
     <string name="search_try_filters">Or ask by type, date, app or place</string>
     <string name="detail_place">Place</string>
     <string name="geonames_credit">Place names from GeoNames (geonames.org), CC BY 4.0</string>
-    <string name="built_in_viewer">Open files in Filer</string>
-    <string name="built_in_viewer_body">Photos, videos, PDFs, text files and recordings open in Filer\'s viewer, with the AI plugins. Use Open with there to pick another app. Turn off to use your default apps.</string>
+    <string name="built_in_viewer">Open files in File Manager</string>
+    <string name="built_in_viewer_body">Photos, videos, PDFs, text files and recordings open in File Manager\'s viewer, with the AI plugins. Use Open with there to pick another app. Turn off to use your default apps.</string>
 
     <!-- Developer mode (index with a USB-connected Mac) -->
     <string name="developer_mode_on">Developer mode on</string>
@@ -588,7 +588,7 @@
     <string name="via_mac_notification_title">Indexing via Mac · %1$d of %2$d files</string>
     <string name="engines_title">Vectors by engine</string>
     <string name="phone_colors">Use phone colours</string>
-    <string name="phone_colors_body">Match your wallpaper. Off: Filer blue</string>
+    <string name="phone_colors_body">Match your wallpaper. Off: File Manager blue</string>
 
     <!-- One day's files (from Browse › Earlier this week) -->
     <string name="day_night">Night</string>
@@ -627,10 +627,10 @@
     <string name="updates_title">Updates</string>
     <string name="updates_check">Check for updates</string>
     <string name="updates_checking">Checking for updates…</string>
-    <string name="updates_up_to_date">Filer is up to date (v%1$s)</string>
-    <string name="updates_available_title">Filer v%1$s is available</string>
+    <string name="updates_up_to_date">File Manager is up to date (v%1$s)</string>
+    <string name="updates_available_title">File Manager v%1$s is available</string>
     <string name="updates_ready_title">Update ready to install</string>
-    <string name="updates_ready_body">Filer v%1$s has been downloaded</string>
+    <string name="updates_ready_body">File Manager v%1$s has been downloaded</string>
     <string name="updates_action_update">Update</string>
     <string name="updates_action_download">Download &amp; install (%1$s)</string>
     <string name="updates_action_install">Install update</string>
@@ -638,5 +638,5 @@
     <string name="updates_auto_check">Check for updates automatically</string>
     <string name="updates_auto_check_body">Checks GitHub Releases periodically when connected to the internet</string>
     <string name="updates_error">Couldn\'t check for updates. Check your connection.</string>
-    <string name="updates_install_permission_prompt">Please allow Filer to install unknown apps in system settings to update</string>
+    <string name="updates_install_permission_prompt">Please allow File Manager to install unknown apps in system settings to update</string>
 </resources>

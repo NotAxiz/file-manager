@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Filer"
+rootProject.name = "File Manager"
 include(":app")

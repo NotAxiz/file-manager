@@ -84,9 +84,9 @@
             android:name=".data.worker.IndexNotificationReceiver"
             android:exported="false">
             <intent-filter>
-                <action android:name="com.navaneeth.filer.action.INDEX_PAUSE" />
-                <action android:name="com.navaneeth.filer.action.INDEX_RESUME" />
-                <action android:name="com.navaneeth.filer.action.INDEX_STOP" />
+                <action android:name="com.filemanager.filemanager.action.INDEX_PAUSE" />
+                <action android:name="com.filemanager.filemanager.action.INDEX_RESUME" />
+                <action android:name="com.filemanager.filemanager.action.INDEX_STOP" />
             </intent-filter>
         </receiver>
 

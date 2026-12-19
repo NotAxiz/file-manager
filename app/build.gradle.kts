@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "com.navaneeth.filer"
+    namespace = "com.filemanager.filemanager"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.navaneeth.filer"
+        applicationId = "com.filemanager.filemanager"
         minSdk = 31
         targetSdk = 35
         versionCode = (project.findProperty("versionCode") as String?)?.toIntOrNull() ?: 5

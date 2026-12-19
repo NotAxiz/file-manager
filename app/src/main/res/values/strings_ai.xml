@@ -108,7 +108,7 @@
     <string name="ai_no_speech">No speech found</string>
     <string name="ai_tap_line">Tap a line to play from there</string>
     <string name="ai_long_recording_title">Transcribe a long recording?</string>
-    <string name="ai_long_recording_body">This recording is %s long. Transcribing takes a while and uses the battery; keep Filer open.</string>
+    <string name="ai_long_recording_body">This recording is %s long. Transcribing takes a while and uses the battery; keep File Manager open.</string>
     <string name="ai_play">Play</string>
     <string name="ai_pause">Pause</string>
     <string name="ai_stop">Stop</string>
@@ -132,7 +132,7 @@
 
     <!-- Tags -->
     <string name="section_tags">Tags</string>
-    <string name="tags_hint">Tags you add, plus ones Filer suggests from what a file is about. Tap a tag to see its files.</string>
+    <string name="tags_hint">Tags you add, plus ones File Manager suggests from what a file is about. Tap a tag to see its files.</string>
     <string name="tag_empty_title">No files with this tag</string>
     <string name="tag_empty_body">Files tagged here and deleted elsewhere drop out on their own.</string>
     <plurals name="tag_files">
@@ -143,7 +143,7 @@
     <!-- Manage tags -->
     <string name="manage_tags_title">Manage tags</string>
     <string name="manage_tags_action">Manage</string>
-    <string name="manage_tags_body">Tags you added and ones Filer suggested. Tap a tag to see its files.</string>
+    <string name="manage_tags_body">Tags you added and ones File Manager suggested. Tap a tag to see its files.</string>
     <plurals name="manage_tags_count">
         <item quantity="one">%d tag</item>
         <item quantity="other">%d tags</item>
@@ -155,7 +155,7 @@
     <string name="manage_tags_delete_body">The tag is taken off every file. The files themselves aren\'t touched.</string>
     <string name="manage_tags_rename_title">Rename tag</string>
     <string name="manage_tags_rename_body">If a tag with this name exists, the two are merged.</string>
-    <string name="manage_tags_suggested_title">Suggested by Filer</string>
+    <string name="manage_tags_suggested_title">Suggested by File Manager</string>
     <string name="manage_tags_remove_suggested">Remove all suggested tags</string>
     <plurals name="manage_tags_suggested_count">
         <item quantity="one">%d suggested tag on your files</item>
