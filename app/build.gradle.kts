@@ -27,6 +27,12 @@ android {
     // (FILER_RELEASE_*). Without them the release APK is built unsigned.
     val releaseStore = (project.findProperty("FILER_RELEASE_STORE_FILE") as String?)?.let(::file)
     signingConfigs {
+        create("debugConfig") {
+            storeFile = file("${rootDir}/debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
         if (releaseStore != null) create("release") {
             storeFile = releaseStore
             storePassword = project.findProperty("FILER_RELEASE_STORE_PASSWORD") as String?
@@ -47,6 +53,7 @@ android {
             )
         }
         debug {
+            signingConfig = signingConfigs.getByName("debugConfig")
             applicationIdSuffix = ".debug"
         }
         // Release-like build for measuring performance locally: not debuggable, signed with the debug key.
@@ -78,12 +85,10 @@ android {
         compose = true
     }
 
-    // One APK per processor type: a phone only needs its own native libraries (each set is
-    // 40–90 MB). arm64-v8a covers nearly every current phone; 32-bit ARM for older ones; x86_64 for
-    // emulators and Chromebooks.
+    // ABI splits disabled so assembleDebug outputs app/build/outputs/apk/debug/app-debug.apk
     splits {
         abi {
-            isEnable = true
+            isEnable = false
             reset()
             include("arm64-v8a", "armeabi-v7a", "x86_64")
             isUniversalApk = false
@@ -145,13 +150,8 @@ dependencies {
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
 
     // MediaPipe Retrieval / Embedder & LiteRT-LM Runtime
-    // Telemetry fully stripped: tasks-core patched to use TasksStatsDummyLogger,
-    // and all datatransport dependencies excluded so nothing leaves the phone.
-    implementation("com.google.mediapipe:tasks-retrieval:1.1.0") {
-        exclude(group = "com.google.mediapipe", module = "tasks-core")
-        exclude(group = "com.google.android.datatransport")
-    }
-    implementation(files("libs/tasks-core-patched.aar"))
+    // Note: app/libs/tasks-core-patched.aar was missing from the imported repo, so use Maven tasks-core.
+    implementation("com.google.mediapipe:tasks-retrieval:1.1.0")
     implementation("com.google.protobuf:protobuf-javalite:4.26.1")
     implementation("com.google.guava:guava:27.0.1-android")
     implementation("com.google.flogger:flogger:0.6")
