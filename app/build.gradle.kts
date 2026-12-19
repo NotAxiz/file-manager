@@ -85,6 +85,17 @@ android {
         compose = true
     }
 
+    // Optional ABI filter for smaller single-architecture builds (e.g. -PtargetAbi=arm64-v8a).
+    // Left unset for default assembleDebug so app-debug.apk works on emulators and all devices.
+    val targetAbi = project.findProperty("targetAbi") as String?
+    if (!targetAbi.isNullOrBlank()) {
+        defaultConfig {
+            ndk {
+                abiFilters += targetAbi.split(",").map { it.trim() }.filter { it.isNotEmpty() }
+            }
+        }
+    }
+
     // ABI splits disabled so assembleDebug outputs app/build/outputs/apk/debug/app-debug.apk
     splits {
         abi {
@@ -96,6 +107,9 @@ android {
     }
 
     packaging {
+        jniLibs {
+            useLegacyPackaging = true
+        }
         resources {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
         }

@@ -6,6 +6,7 @@ build/
 .cxx
 /captures
 *.apk
+!screenshots/*.apk
 *.aab
 
 # Local machine
